@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>skyMovies Favicon</title>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#60a5fa"/>
+      <stop offset="1" stop-color="#2563eb"/>
+    </linearGradient>
+    <filter id="s" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+  <!-- Cloud -->
+  <g filter="url(#s)">
+    <path fill="url(#g)" d="M24.5,46h21.2c6.1,0,11.1-4.9,11.1-11s-4.9-11-11-11h-0.3c-1.7-6.4-7.6-11-14.5-11
+      c-8.3,0-15,6.7-15,15c0,0.5,0,1,0.1,1.5c-5.5,0.8-9.7,5.6-9.7,11.3c0,6.3,5.2,11.3,11.5,11.3H24.5z"/>
+    <!-- Play button -->
+    <path fill="#ffffff" d="M29 30.5c0-1.1 1.2-1.8 2.2-1.2l12.8 7.5c1 0.6 1 2 0 2.6l-12.8 7.5c-1 0.6-2.2-0.1-2.2-1.2V30.5z"/>
+    <!-- Little star/spark to suggest 'sky' -->
+    <path fill="#ffffff" d="M47 20l1.2 2.6 2.8.3-2.2 1.9.7 2.7-2.5-1.4-2.5 1.4.7-2.7-2.2-1.9 2.8-.3L47 20z" opacity="0.9"/>
+  </g>
+</svg>
